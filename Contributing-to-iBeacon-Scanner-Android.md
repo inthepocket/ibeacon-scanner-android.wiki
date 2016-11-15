@@ -6,7 +6,7 @@ If you need to change the code base, the best way is to fork this repository. If
 
 ### Run the code
 
-After forking and pulling the code to your computer, we encourage you to use [Android Studio](https://developer.android.com/studio/index.html) to edit it.
+After forking and pulling the code to your computer, we advise you to use [Android Studio](https://developer.android.com/studio/index.html) to edit it.
 
 You will have to add 3 empty variables to your global gradle.properties to be able to build:
 
