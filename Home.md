@@ -9,6 +9,7 @@ Welcome to the ibeacon-scanner-android wiki!
 * On iOS, apps are notified when they exit the range of an iBeacon. Add this behavior.
 * The OnScanResult is called every few seconds when we are in the range of an iBeacon. Only pass the first, as an enter. Even when the service or app restarts. Until exit has happened.
 * The IBeaconScanner can be used in an App (foreground) or in a Service (background).
+* Scan with [ScanSettings.SCAN_MODE_LOW_POWER](https://developer.android.com/reference/android/bluetooth/le/ScanSettings.html#SCAN_MODE_LOW_POWER) mode to use less power.
 
 # Requirements to perform an iBeacon scan
 
