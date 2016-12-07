@@ -18,3 +18,7 @@ Welcome to the ibeacon-scanner-android wiki!
 * Have location on: **Android 6+**.
 * Have [location runtime permission](https://developer.android.com/training/permissions/requesting.html): **Android 6+**.
 * Maximum start 5 scans in 30 seconds: **Android 7+**.
+
+# News
+
+* [http://developer.inthepocket.mobi/2016/11/24/ibeacon-scanner-android/](http://developer.inthepocket.mobi/2016/11/24/ibeacon-scanner-android/)
