@@ -23,3 +23,4 @@ Welcome to the ibeacon-scanner-android wiki!
 # News
 
 * [http://developer.inthepocket.mobi/2016/11/24/ibeacon-scanner-android/](http://developer.inthepocket.mobi/2016/11/24/ibeacon-scanner-android/)
+* [http://getharald.com/blog2/product-update-december?utm_content=buffer62451&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer](http://getharald.com/blog2/product-update-december?utm_content=buffer62451&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
