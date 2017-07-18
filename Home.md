@@ -15,6 +15,7 @@ Welcome to the ibeacon-scanner-android wiki!
 
 * Have a Bluetooth LE chip: **any**.
 * Have Bluetooth on: **any**.
+* At least Android 5.
 * Have location on: **Android 6+**.
 * Have [location runtime permission](https://developer.android.com/training/permissions/requesting.html): **Android 6+**.
 * Maximum start 5 scans in 30 seconds: **Android 7+**.
